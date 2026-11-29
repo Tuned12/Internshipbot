@@ -175,9 +175,7 @@
  "Alven": [
   "https://www.welcometothejungle.com/fr/companies/virgil/jobs/bras-droit-ceo-stage_paris_VIRGI_1ANLomd"
  ],
- "_fail": {
-  "JobTeaser": 3
- },
+ "_fail": {},
  "Crédit Agricole": [
   "https://groupecreditagricole.jobs/fr/developpez-votre-carriere/votre-profil/stage/",
   "https://groupecreditagricole.jobs/fr/developpez-votre-carriere/votre-profil/un-stage-de-3eme/",
@@ -483,6 +481,7 @@
   "https://www.jobteaser.com/en/job-offers/0b5421e4-83f9-4fa0-9fba-33a7cb112101-chanel-stage-assistant-e-charge-e-de-projet-qualite-industrialisation-maroquinerie-h-f-x-mode-fevrier-2027",
   "https://www.jobteaser.com/en/job-offers/0b6fcea9-d4cd-48c1-a692-0aaad679ae07-betc-magasins-generaux-assistant-de-projet-en-ingenierie-culturelle-h-f-x-stage",
   "https://www.jobteaser.com/en/job-offers/0b741b2a-479e-478b-a441-97a4eb6f280b-onepoint-stage-de-fin-d-etudes-consultant-strategie-ia-f-h",
+  "https://www.jobteaser.com/en/job-offers/0bbafdbe-893d-4313-94b5-e62eae2343fe-dior-assistant-chef-de-projet-supply-chain-omnistock-f-h-stage",
   "https://www.jobteaser.com/en/job-offers/0bdcc867-f6a0-4e2a-af6d-c5aa84f301d6-orano-charge-de-marketing-digital-data-developpement-f-h",
   "https://www.jobteaser.com/en/job-offers/0c2fde49-9bff-432f-a469-e72a9820819a-ossiam-stage-data-engineer-referentiel-instruments-financiers-h-f",
   "https://www.jobteaser.com/en/job-offers/0c525515-0226-4f19-b0a1-2398170aa261-mars-stage-mars-food-assistant-e-chef-de-produits-suzi-wan-h-f-x-janvier-2027-paris-6-mois",
@@ -897,6 +896,7 @@
   "https://www.jobteaser.com/en/job-offers/50c85c74-fb0e-4fe7-bfa8-c11f7fc0a0e3-forvis-mazars-stage-de-fin-d-etudes-ou-cesure-6-mois-analyste-corporate-finance-m-a-debut-2027-h-f",
   "https://www.jobteaser.com/en/job-offers/50d4230a-5f3b-4c01-aa21-5c9ed9d3778f-orange-business-stage-charge-de-communication-et-graphisme-f-h",
   "https://www.jobteaser.com/en/job-offers/50e8a49b-6b90-4dc6-81b0-f71d2de27439-veolia-vesa-stage-ingenieur-r-d-agregation-de-fines-particules-h-f",
+  "https://www.jobteaser.com/en/job-offers/50fef5b1-665c-48d2-a7c6-a98fbb2815e3-dior-assistant-merchandising-joaillerie-horlogerie-europe-f-h-stage",
   "https://www.jobteaser.com/en/job-offers/512da210-6af4-48d3-a8c1-dc6cc6f4e2a1-chanel-stage-assistant-e-supply-chain-planner-haute-joaillerie-horlogerie-joaillerie-mars-2027-h-f-x",
   "https://www.jobteaser.com/en/job-offers/51336a71-db28-4fe2-b901-31f49904a2be-adveris-stage-bras-droit-ceo-h-f",
   "https://www.jobteaser.com/en/job-offers/5140c939-c33e-4e3e-87f4-c608ce061ba1-lvmh-holding-stage-assistant-e-projets-communication-inside-lvmh-lvmh-employer-branding-f-h-6-mois-janvier-2027",
@@ -1130,6 +1130,7 @@
   "https://www.jobteaser.com/en/job-offers/77055b8d-bd40-41ed-ae4a-d1da570fa0ba-accenture-consultant-e-digital-manufacturing-maintenance-en-stage-h-f-paris",
   "https://www.jobteaser.com/en/job-offers/772a1e4f-0c07-44f9-8f6c-55d64c8c2563-kpmg-france-auditeur-stagiaire-gouvernance-risques-controle-interne-et-conformite-h-f",
   "https://www.jobteaser.com/en/job-offers/77333e99-d8a8-4bdb-8508-36161f32643f-procter-gamble-france-strategic-finance-internship",
+  "https://www.jobteaser.com/en/job-offers/774cec82-92ff-4462-94f5-44e3f5995cb6-dior-assistant-client-treatment-high-end-projects-europe-f-h-stage",
   "https://www.jobteaser.com/en/job-offers/7779f5c1-cf62-4796-bc68-287ca799ffbd-dior-assistant-merchandising-homme-europe-f-h-stage",
   "https://www.jobteaser.com/en/job-offers/7784bf02-4883-4311-b8d7-f83a641fb2d5-essilorluxottica-stage-affaires-medicales-communication-et-evenements-internationaux-h-f",
   "https://www.jobteaser.com/en/job-offers/77e65df5-5492-41da-87af-235cbb7e53ec-groupe-bpce-stage-6-mois-private-equity-f-h",
@@ -1155,6 +1156,7 @@
   "https://www.jobteaser.com/en/job-offers/7b1ee9bc-3c06-4847-b2f4-934d6299907a-bouygues-travaux-publics-tfe-pfe-assistant-ingenieur-travaux-h-f",
   "https://www.jobteaser.com/en/job-offers/7b8f7e43-5a1b-4180-aa5d-ac848c765f7e-bnp-paribas-france-stage-charge-de-publicite-h-f",
   "https://www.jobteaser.com/en/job-offers/7ba8d6fe-07bd-478d-a1c8-46d5edd7603c-tiffany-co-stage-assistant-controleur-de-gestion-f-h",
+  "https://www.jobteaser.com/en/job-offers/7baa1fe5-aaf3-47d1-beb5-2cbe31643447-parfums-christian-dior-stage-assistant-e-chef-de-projets-animation-client-prives-interntionaux-janvier-2027",
   "https://www.jobteaser.com/en/job-offers/7bbe013d-457b-4622-92ab-569a289298e6-bnp-paribas-france-stage-credit-advisor-gestion-de-fortune-h-f",
   "https://www.jobteaser.com/en/job-offers/7bdda8a4-fd33-4ee8-ac1d-42937efb5be7-societe-generale-assistant-sales",
   "https://www.jobteaser.com/en/job-offers/7bfc54c1-54fa-49b9-8540-a0755bdc3049-societe-generale-analyste-quantitatif-risque-de-credit-irb-retail",
@@ -1453,6 +1455,7 @@
   "https://www.jobteaser.com/en/job-offers/ad116679-74d4-4c39-8eb8-bf3f6870bd58-saint-laurent-saint-laurent-stage-assistant-media-digital-h-f",
   "https://www.jobteaser.com/en/job-offers/ad2c3c85-b222-49f8-866c-ea22880770d2-dior-assistant-environnement-et-developpement-durable-f-h-stage",
   "https://www.jobteaser.com/en/job-offers/ad585254-f44e-4f28-91b1-7f9dbb42b86b-cgi-stage-assistant-e-gestion-de-projet-f-h",
+  "https://www.jobteaser.com/en/job-offers/ad616389-e2d2-4c6e-a803-e64b6d383ef0-vinci-construction-stage-ingenieur-e-materiel-decarbonisation-et-electrification-du-parc-materiel-f-h",
   "https://www.jobteaser.com/en/job-offers/adc09e5d-4387-4d7b-ae69-c68b4ed9af80-hermes-stage-assistant-chef-de-projet-infrastructure-h-f",
   "https://www.jobteaser.com/en/job-offers/af25e4f5-ef96-439b-b632-58fa2a761f13-credit-agricole-assurances-stage-charge-de-communication-financiere-et-notation-h-f",
   "https://www.jobteaser.com/en/job-offers/af6c4035-a092-437e-98a6-264e7a064031-publicis-france-stage-assistant-chef-de-publicite-h-f",
@@ -1726,6 +1729,7 @@
   "https://www.jobteaser.com/en/job-offers/d9866a25-f792-4ab5-a581-b062086549e1-bnp-paribas-france-stage-assistant-business-development-officer-h-f",
   "https://www.jobteaser.com/en/job-offers/d997a103-5a88-4c34-814d-0feaf0333dd3-bnp-paribas-france-stage-architecte-it-h-f",
   "https://www.jobteaser.com/en/job-offers/d9db8dd5-1db1-426b-801f-dc213ba182f5-groupe-bpce-stage-data-scientist-f-h",
+  "https://www.jobteaser.com/en/job-offers/d9f66989-b272-4223-80a0-6082282e9d27-jcdecaux-stage-international-marketing-assistant-f-h",
   "https://www.jobteaser.com/en/job-offers/d9f99cd9-08ec-4241-8c3a-13d68ff46efd-cgi-stage-data-engineer-f-h",
   "https://www.jobteaser.com/en/job-offers/d9fc52f3-0a08-456f-a831-db57551d8b11-gie-axa-stage-charge-partenariats-culturels-mecenat-mars-2027",
   "https://www.jobteaser.com/en/job-offers/da181de0-60ac-4e02-89e3-210b4fbbdc83-vente-unique-com-chef-fe-de-projet-e-marketing-international-habitat-stage-h-f",
