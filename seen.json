@@ -177,7 +177,9 @@
  "Alven": [
   "https://www.welcometothejungle.com/fr/companies/virgil/jobs/bras-droit-ceo-stage_paris_VIRGI_1ANLomd"
  ],
- "_fail": {},
+ "_fail": {
+  "JobTeaser": 1
+ },
  "Crédit Agricole": [
   "https://groupecreditagricole.jobs/fr/developpez-votre-carriere/votre-profil/stage/",
   "https://groupecreditagricole.jobs/fr/developpez-votre-carriere/votre-profil/un-stage-de-3eme/",
@@ -356,6 +358,7 @@
   "https://talents.bpifrance.fr/opportunites/charge-d-analyses-tresorerie-f-h/?id=9994-21",
   "https://talents.bpifrance.fr/opportunites/charge-d-etudes-f-h-14/?id=10133-40",
   "https://talents.bpifrance.fr/opportunites/charge-d-etudes-f-h-4/?id=10152-43",
+  "https://talents.bpifrance.fr/opportunites/charge-d-etudes-f-h-6/?id=10121-44",
   "https://talents.bpifrance.fr/opportunites/charge-de-developpement-du-fonds-bpifrance-defense-f-h/?id=10237-42",
   "https://talents.bpifrance.fr/opportunites/charge-de-developpement-produits-financement-f-h/?id=10039-72",
   "https://talents.bpifrance.fr/opportunites/charge-de-mission-agents-ia-outils-et-methode-f-h/?id=10044-02",
