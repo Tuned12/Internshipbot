@@ -28,6 +28,7 @@
   "https://careers.societegenerale.com/offres-d-emploi/stage-assistant-banquier-prive-359-fr",
   "https://careers.societegenerale.com/offres-d-emploi/stage-assistant-banquier-prive-472-fr",
   "https://careers.societegenerale.com/offres-d-emploi/stage-banquier-patrimonial-358-fr",
+  "https://careers.societegenerale.com/offres-d-emploi/stage-charge-daffaires-entreprise-1200-fr",
   "https://careers.societegenerale.com/offres-d-emploi/stage-conseil-marche-des-professionnels-378-fr",
   "https://careers.societegenerale.com/offres-d-emploi/stage-conseil-marche-des-professionnels-386-fr",
   "https://careers.societegenerale.com/offres-d-emploi/stage-conseiller-accueil-395-fr",
@@ -180,6 +181,7 @@
   "https://tikehau-capital-career.talentview.io/jobs/qurcam?source=site_entreprise&utm_source=site_entreprise&coopt=on",
   "https://tikehau-capital-career.talentview.io/jobs/sqs2ho?source=site_entreprise&utm_source=site_entreprise&coopt=on",
   "https://tikehau-capital-career.talentview.io/jobs/tpavsb?source=site_entreprise&utm_source=site_entreprise&coopt=on",
+  "https://tikehau-capital-career.talentview.io/jobs/tylse3?source=site_entreprise&utm_source=site_entreprise&coopt=on",
   "https://tikehau-capital-career.talentview.io/jobs/uq4fxc?source=site_entreprise&utm_source=site_entreprise&coopt=on",
   "https://tikehau-capital-career.talentview.io/jobs/vfpwli?source=site_entreprise&utm_source=site_entreprise&coopt=on",
   "https://tikehau-capital-career.talentview.io/jobs/yzus2b?source=site_entreprise&utm_source=site_entreprise&coopt=on",
@@ -192,7 +194,9 @@
  "Alven": [
   "https://www.welcometothejungle.com/fr/companies/virgil/jobs/bras-droit-ceo-stage_paris_VIRGI_1ANLomd"
  ],
- "_fail": {},
+ "_fail": {
+  "JobTeaser": 1
+ },
  "Crédit Agricole": [
   "https://groupecreditagricole.jobs/fr/developpez-votre-carriere/votre-profil/stage/",
   "https://groupecreditagricole.jobs/fr/developpez-votre-carriere/votre-profil/un-stage-de-3eme/",
@@ -299,6 +303,7 @@
   "https://www.jobs.amundi.com/offre-de-emploi/emploi-stage-assistant-chef-de-projets-evenementiels-h-f_115292.aspx",
   "https://www.jobs.amundi.com/offre-de-emploi/emploi-stage-assistant-coordination-de-projets-marque-publicite-h-f-_113902.aspx",
   "https://www.jobs.amundi.com/offre-de-emploi/emploi-stage-assistant-d-administration-de-portefeuille-h-f_117798.aspx",
+  "https://www.jobs.amundi.com/offre-de-emploi/emploi-stage-assistant-e-marketing-digital-h-f_118064.aspx",
   "https://www.jobs.amundi.com/offre-de-emploi/emploi-stage-assistant-e-produits-financiers-et-coordination-internationale-en-asset-management-h-f_117404.aspx",
   "https://www.jobs.amundi.com/offre-de-emploi/emploi-stage-assistant-e-responsable-grands-comptes-gestion-et-pilotage-des-operations-h-f_117478.aspx",
   "https://www.jobs.amundi.com/offre-de-emploi/emploi-stage-assistant-gerant-actions-thematiques-h-f_115782.aspx",
@@ -314,6 +319,7 @@
   "https://www.jobs.amundi.com/offre-de-emploi/emploi-stage-business-analyst-moa-gestion-it-front-office-project-h-f_117695.aspx",
   "https://www.jobs.amundi.com/offre-de-emploi/emploi-stage-business-controller-h-f_117060.aspx",
   "https://www.jobs.amundi.com/offre-de-emploi/emploi-stage-charge-de-processus-operationnels-h-f_117469.aspx",
+  "https://www.jobs.amundi.com/offre-de-emploi/emploi-stage-charge-e-d-affaires-junior-en-epargne-salariale-et-retraite-h-f_116615.aspx",
   "https://www.jobs.amundi.com/offre-de-emploi/emploi-stage-charge-e-de-marketing-et-communication-b2b-amundi-epargne-salariale-retraite-h-f_117790.aspx",
   "https://www.jobs.amundi.com/offre-de-emploi/emploi-stage-charge-e-de-projet-marketing-contenus-digitaux-web-marketing-h-f_115975.aspx",
   "https://www.jobs.amundi.com/offre-de-emploi/emploi-stage-chef-de-projet-metiers-et-ia-h-f_117914.aspx",
@@ -338,12 +344,14 @@
   "https://www.jobs.amundi.com/offre-de-emploi/emploi-stage-gestionnaire-administratif-h-f_117868.aspx",
   "https://www.jobs.amundi.com/offre-de-emploi/emploi-stage-ingenierie-financiere-h-f_117674.aspx",
   "https://www.jobs.amundi.com/offre-de-emploi/emploi-stage-ingenierie-quantitative-produit-structures-cross-assets-h-f_117795.aspx",
+  "https://www.jobs.amundi.com/offre-de-emploi/emploi-stage-ingenieur-en-developpement-logiciel-h-f_118070.aspx",
   "https://www.jobs.amundi.com/offre-de-emploi/emploi-stage-intitule-du-poste-assistant-coordinateur-risques-surveillance-permanente-middle-office-h-f_117402.aspx",
   "https://www.jobs.amundi.com/offre-de-emploi/emploi-stage-investment-ai-automation-intern-h-f_117507.aspx",
   "https://www.jobs.amundi.com/offre-de-emploi/emploi-stage-investment-product-strategy-etf-indexing-index-mandates-h-f_117305.aspx",
   "https://www.jobs.amundi.com/offre-de-emploi/emploi-stage-investment-risk-data-analyst-h-f_114058.aspx",
   "https://www.jobs.amundi.com/offre-de-emploi/emploi-stage-it-data-analyst-fund-channel-h-f_116359.aspx",
   "https://www.jobs.amundi.com/offre-de-emploi/emploi-stage-legal-officer-h-f_117066.aspx",
+  "https://www.jobs.amundi.com/offre-de-emploi/emploi-stage-marketing-communication-visuelle-education-financiere-epargne-salariale-et-retraite-h-f_116977.aspx",
   "https://www.jobs.amundi.com/offre-de-emploi/emploi-stage-marketing-content-ia-automatisation-h-f_116950.aspx",
   "https://www.jobs.amundi.com/offre-de-emploi/emploi-stage-marketing-financier-strategie-asset-management-h-f_116638.aspx",
   "https://www.jobs.amundi.com/offre-de-emploi/emploi-stage-marketing-produit-et-mise-en-marche-amundi-actifs-prives-alternatifs-h-f_116407.aspx",
@@ -397,6 +405,7 @@
   "https://caissedesdepots-recrute.fr/offre/stage-6-mois-a-compter-de-janvier-2027-charge-chargee-de-communication-hf-lyon/",
   "https://caissedesdepots-recrute.fr/offre/stage-6-mois-a-partir-de-janvier-2027-charge-chargee-dinvestissement-entreprises-hf-paris/",
   "https://caissedesdepots-recrute.fr/offre/stage-6-mois-affaires-europeennes-a-bruxelles/",
+  "https://caissedesdepots-recrute.fr/offre/stage-6-mois-chargechargee-de-mission-aupres-du-directeur-de-departement-infrastructures-hf-paris/",
   "https://caissedesdepots-recrute.fr/offre/stage-6-mois-chargee-de-mission-veille-et-prospective-fh-pi0100-paris/",
   "https://caissedesdepots-recrute.fr/offre/stage-6-mois-gestions-actions-fh-paris/",
   "https://caissedesdepots-recrute.fr/offre/stage-6-mois-juriste-financier-fh-paris/",
@@ -432,7 +441,7 @@
   "Alven": "https://alven.co/careers",
   "JobTeaser": "https://www.jobteaser.com/en/job-offers?contract=internship&lat=48.853495&lng=2.348391&localized_location=Paris%2C+France&location=France%3A%3A%C3%8Ele-de-France%3A%3AParis%3A%3AParis%3A%3A_bG9jYWxpdHk6ZnI6Y2l0eTpmemVIZnJnZDJQekhETTNCZXE0NlUyL3pFMG89&radius=30&sort=recency"
  },
- "_hb": "2026-12-06",
+ "_hb": "2026-12-07",
  "JobTeaser": [
   "https://www.jobteaser.com/en/job-offers/0054fbbe-b164-41e1-aa4d-244be762c883-guerlain-stage-assistant-recrutement-young-talents-projets-rh",
   "https://www.jobteaser.com/en/job-offers/0070eeb1-fc24-4fb6-a41b-f685165ec09e-guerlain-stage-achats-packaging-f-h",
