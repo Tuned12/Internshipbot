@@ -40,6 +40,7 @@
   "https://careers.societegenerale.com/offres-d-emploi/stage-conseiller-clientele-particulier-385-fr",
   "https://careers.societegenerale.com/offres-d-emploi/stage-conseiller-clientele-particulier-389-fr",
   "https://careers.societegenerale.com/offres-d-emploi/stage-conseiller-clientele-professionnel-1275-fr",
+  "https://careers.societegenerale.com/offres-d-emploi/stage-conseiller-clientele-professionnels-1361-fr",
   "https://careers.societegenerale.com/offres-d-emploi/stage-etude-dactifs-financiers-26000NUL-fr",
   "https://careers.societegenerale.com/offres-d-emploi/stage-support-onboarding-clients-26000N5G-fr"
  ],
@@ -196,7 +197,7 @@
   "https://www.welcometothejungle.com/fr/companies/virgil/jobs/bras-droit-ceo-stage_paris_VIRGI_1ANLomd"
  ],
  "_fail": {
-  "JobTeaser": 2
+  "JobTeaser": 3
  },
  "Crédit Agricole": [
   "https://groupecreditagricole.jobs/fr/developpez-votre-carriere/votre-profil/stage/",
@@ -298,12 +299,14 @@
   "https://www.jobs.amundi.com/offre-de-emploi/emploi-stage-analyste-multigestion-private-equity-h-f_116979.aspx",
   "https://www.jobs.amundi.com/offre-de-emploi/emploi-stage-analyste-proposition-client-h-f_116250.aspx",
   "https://www.jobs.amundi.com/offre-de-emploi/emploi-stage-analyste-stagiaire-capital-naturel-h-f_117405.aspx",
+  "https://www.jobs.amundi.com/offre-de-emploi/emploi-stage-analyste-transition-energetique-h-f_116166.aspx",
   "https://www.jobs.amundi.com/offre-de-emploi/emploi-stage-assistant-architecte-developpeur-solution-de-pilotage-si-amundi-h-f_117474.aspx",
   "https://www.jobs.amundi.com/offre-de-emploi/emploi-stage-assistant-chef-de-projet-formation-ia-digital-learning-h-f_117904.aspx",
   "https://www.jobs.amundi.com/offre-de-emploi/emploi-stage-assistant-chef-de-projet-marketing-institutionnel-h-f_115929.aspx",
   "https://www.jobs.amundi.com/offre-de-emploi/emploi-stage-assistant-chef-de-projets-evenementiels-h-f_115292.aspx",
   "https://www.jobs.amundi.com/offre-de-emploi/emploi-stage-assistant-coordination-de-projets-marque-publicite-h-f-_113902.aspx",
   "https://www.jobs.amundi.com/offre-de-emploi/emploi-stage-assistant-d-administration-de-portefeuille-h-f_117798.aspx",
+  "https://www.jobs.amundi.com/offre-de-emploi/emploi-stage-assistant-e-cyber-resilience-et-risques-it-h-f_118060.aspx",
   "https://www.jobs.amundi.com/offre-de-emploi/emploi-stage-assistant-e-marketing-digital-h-f_118064.aspx",
   "https://www.jobs.amundi.com/offre-de-emploi/emploi-stage-assistant-e-produits-financiers-et-coordination-internationale-en-asset-management-h-f_117404.aspx",
   "https://www.jobs.amundi.com/offre-de-emploi/emploi-stage-assistant-e-responsable-grands-comptes-gestion-et-pilotage-des-operations-h-f_117478.aspx",
@@ -321,6 +324,7 @@
   "https://www.jobs.amundi.com/offre-de-emploi/emploi-stage-business-controller-h-f_117060.aspx",
   "https://www.jobs.amundi.com/offre-de-emploi/emploi-stage-charge-de-processus-operationnels-h-f_117469.aspx",
   "https://www.jobs.amundi.com/offre-de-emploi/emploi-stage-charge-e-d-affaires-junior-en-epargne-salariale-et-retraite-h-f_116615.aspx",
+  "https://www.jobs.amundi.com/offre-de-emploi/emploi-stage-charge-e-de-communication-specialiste-design-h-f_117805.aspx",
   "https://www.jobs.amundi.com/offre-de-emploi/emploi-stage-charge-e-de-marketing-et-communication-b2b-amundi-epargne-salariale-retraite-h-f_117790.aspx",
   "https://www.jobs.amundi.com/offre-de-emploi/emploi-stage-charge-e-de-projet-marketing-contenus-digitaux-web-marketing-h-f_115975.aspx",
   "https://www.jobs.amundi.com/offre-de-emploi/emploi-stage-chef-de-projet-metiers-et-ia-h-f_117914.aspx",
@@ -443,7 +447,7 @@
   "Alven": "https://alven.co/careers",
   "JobTeaser": "https://www.jobteaser.com/en/job-offers?contract=internship&lat=48.853495&lng=2.348391&localized_location=Paris%2C+France&location=France%3A%3A%C3%8Ele-de-France%3A%3AParis%3A%3AParis%3A%3A_bG9jYWxpdHk6ZnI6Y2l0eTpmemVIZnJnZDJQekhETTNCZXE0NlUyL3pFMG89&radius=30&sort=recency"
  },
- "_hb": "2026-12-07",
+ "_hb": "2026-12-08",
  "JobTeaser": [
   "https://www.jobteaser.com/en/job-offers/0054fbbe-b164-41e1-aa4d-244be762c883-guerlain-stage-assistant-recrutement-young-talents-projets-rh",
   "https://www.jobteaser.com/en/job-offers/0070eeb1-fc24-4fb6-a41b-f685165ec09e-guerlain-stage-achats-packaging-f-h",
