@@ -39,6 +39,7 @@
   "https://careers.societegenerale.com/offres-d-emploi/stage-conseiller-clientele-particulier-172-fr",
   "https://careers.societegenerale.com/offres-d-emploi/stage-conseiller-clientele-particulier-385-fr",
   "https://careers.societegenerale.com/offres-d-emploi/stage-conseiller-clientele-particulier-389-fr",
+  "https://careers.societegenerale.com/offres-d-emploi/stage-conseiller-clientele-professionnel-1275-fr",
   "https://careers.societegenerale.com/offres-d-emploi/stage-etude-dactifs-financiers-26000NUL-fr",
   "https://careers.societegenerale.com/offres-d-emploi/stage-support-onboarding-clients-26000N5G-fr"
  ],
@@ -195,7 +196,7 @@
   "https://www.welcometothejungle.com/fr/companies/virgil/jobs/bras-droit-ceo-stage_paris_VIRGI_1ANLomd"
  ],
  "_fail": {
-  "JobTeaser": 1
+  "JobTeaser": 2
  },
  "Crédit Agricole": [
   "https://groupecreditagricole.jobs/fr/developpez-votre-carriere/votre-profil/stage/",
@@ -380,6 +381,7 @@
   "https://talents.bpifrance.fr/opportunites/analyste-investissement-f-h/?id=10188-18",
   "https://talents.bpifrance.fr/opportunites/analyste-large-venture-f-h/?id=9971-49",
   "https://talents.bpifrance.fr/opportunites/analyste-private-equity-fonds-de-fonds-regionaux-f-h/?id=10139-02",
+  "https://talents.bpifrance.fr/opportunites/analyste-ratio-solvabilite-f-h/?id=10008-84",
   "https://talents.bpifrance.fr/opportunites/analyste-risque-f-h/?id=10001-71",
   "https://talents.bpifrance.fr/opportunites/analyste-risques-recouvrement-f-h/?id=10035-33",
   "https://talents.bpifrance.fr/opportunites/analyste-vc-french-touch-capital-f-h/?id=10157-17",
