@@ -70,6 +70,7 @@
   "https://recrutement.natixis.com/job/stage-6-mois-assistant-analyste-covered-bonds-f-h",
   "https://recrutement.natixis.com/job/stage-6-mois-assistant-analyste-risque-de-credit-fonds-f-h",
   "https://recrutement.natixis.com/job/stage-6-mois-assistant-gerant-conseil-f-h",
+  "https://recrutement.natixis.com/job/stage-6-mois-assistant-structureur-global-securities-financing-f-h",
   "https://recrutement.natixis.com/job/stage-6-mois-assistant-syndication-obligataire-f-h",
   "https://recrutement.natixis.com/job/stage-6-mois-assistant-trader-tresorerie-lt-f-h",
   "https://recrutement.natixis.com/job/stage-6-mois-calculation-agent-assistant-f-h",
@@ -220,7 +221,11 @@
  "Alven": [
   "https://www.welcometothejungle.com/fr/companies/virgil/jobs/bras-droit-ceo-stage_paris_VIRGI_1ANLomd"
  ],
- "_fail": {},
+ "_fail": {
+  "Crédit Agricole": 1,
+  "Amundi": 1,
+  "JobTeaser": 1
+ },
  "Crédit Agricole": [
   "https://groupecreditagricole.jobs/fr/developpez-votre-carriere/votre-profil/stage/",
   "https://groupecreditagricole.jobs/fr/developpez-votre-carriere/votre-profil/un-stage-de-3eme/",
@@ -439,6 +444,7 @@
   "https://talents.bpifrance.fr/opportunites/charge-d-etudes-f-h-14/?id=10133-40",
   "https://talents.bpifrance.fr/opportunites/charge-d-etudes-f-h-4/?id=10152-43",
   "https://talents.bpifrance.fr/opportunites/charge-d-etudes-f-h-6/?id=10121-44",
+  "https://talents.bpifrance.fr/opportunites/charge-d-etudes-innovation-f-h-3/?id=10166-23",
   "https://talents.bpifrance.fr/opportunites/charge-d-operations-de-financement-f-h-3/?id=10034-85",
   "https://talents.bpifrance.fr/opportunites/charge-d-operations-de-financement-f-h-4/?id=10031-18",
   "https://talents.bpifrance.fr/opportunites/charge-d-operations-de-financement-immateriel-innovation-et-international-f-h-2/?id=10060-42",
