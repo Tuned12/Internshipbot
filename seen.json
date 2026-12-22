@@ -222,9 +222,10 @@
   "https://www.welcometothejungle.com/fr/companies/virgil/jobs/bras-droit-ceo-stage_paris_VIRGI_1ANLomd"
  ],
  "_fail": {
-  "Crédit Agricole": 20,
-  "Amundi": 20,
-  "JobTeaser": 3
+  "Crédit Agricole": 21,
+  "Amundi": 21,
+  "JobTeaser": 4,
+  "Bank of America": 1
  },
  "Crédit Agricole": [
   "https://groupecreditagricole.jobs/fr/developpez-votre-carriere/votre-profil/stage/",
