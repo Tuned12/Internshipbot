@@ -194,6 +194,7 @@
   "https://tikehau-capital-career.talentview.io/jobs/fg05ga?source=site_entreprise&utm_source=site_entreprise&coopt=on",
   "https://tikehau-capital-career.talentview.io/jobs/fnm2v5?source=site_entreprise&utm_source=site_entreprise&coopt=on",
   "https://tikehau-capital-career.talentview.io/jobs/hc389p?source=site_entreprise&utm_source=site_entreprise&coopt=on",
+  "https://tikehau-capital-career.talentview.io/jobs/hgqrwl?source=site_entreprise&utm_source=site_entreprise&coopt=on",
   "https://tikehau-capital-career.talentview.io/jobs/hl33dv?source=site_entreprise&utm_source=site_entreprise&coopt=on",
   "https://tikehau-capital-career.talentview.io/jobs/i96wo2?source=site_entreprise&utm_source=site_entreprise&coopt=on",
   "https://tikehau-capital-career.talentview.io/jobs/kqyyyl?source=site_entreprise&utm_source=site_entreprise&coopt=on",
@@ -222,9 +223,10 @@
   "https://www.welcometothejungle.com/fr/companies/virgil/jobs/bras-droit-ceo-stage_paris_VIRGI_1ANLomd"
  ],
  "_fail": {
-  "Crédit Agricole": 23,
-  "Amundi": 23,
-  "JobTeaser": 6
+  "Crédit Agricole": 24,
+  "Amundi": 24,
+  "JobTeaser": 7,
+  "Bank of America": 1
  },
  "Crédit Agricole": [
   "https://groupecreditagricole.jobs/fr/developpez-votre-carriere/votre-profil/stage/",
@@ -447,6 +449,7 @@
   "https://talents.bpifrance.fr/opportunites/charge-d-etudes-f-h-4/?id=10152-43",
   "https://talents.bpifrance.fr/opportunites/charge-d-etudes-f-h-6/?id=10121-44",
   "https://talents.bpifrance.fr/opportunites/charge-d-etudes-innovation-f-h-3/?id=10166-23",
+  "https://talents.bpifrance.fr/opportunites/charge-d-etudes-innovation-f-h/?id=10046-06",
   "https://talents.bpifrance.fr/opportunites/charge-d-operations-de-financement-f-h-3/?id=10034-85",
   "https://talents.bpifrance.fr/opportunites/charge-d-operations-de-financement-f-h-4/?id=10031-18",
   "https://talents.bpifrance.fr/opportunites/charge-d-operations-de-financement-immateriel-innovation-et-international-f-h-2/?id=10060-42",
