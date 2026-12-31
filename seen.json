@@ -50,6 +50,7 @@
   "https://careers.societegenerale.com/offres-d-emploi/stage-conseiller-clientele-particuliers-1613-fr",
   "https://careers.societegenerale.com/offres-d-emploi/stage-conseiller-clientele-particuliers-1664-fr",
   "https://careers.societegenerale.com/offres-d-emploi/stage-conseiller-clientele-particuliers-2334-fr",
+  "https://careers.societegenerale.com/offres-d-emploi/stage-conseiller-clientele-particuliers-2401-fr",
   "https://careers.societegenerale.com/offres-d-emploi/stage-conseiller-clientele-privee-1991-fr",
   "https://careers.societegenerale.com/offres-d-emploi/stage-conseiller-clientele-professionnel-1275-fr",
   "https://careers.societegenerale.com/offres-d-emploi/stage-conseiller-clientele-professionnels-1361-fr",
@@ -230,8 +231,9 @@
   "https://www.welcometothejungle.com/fr/companies/virgil/jobs/bras-droit-ceo-stage_paris_VIRGI_1ANLomd"
  ],
  "_fail": {
-  "Crédit Agricole": 55,
-  "Amundi": 55
+  "Crédit Agricole": 56,
+  "Amundi": 56,
+  "JobTeaser": 1
  },
  "Crédit Agricole": [
   "https://groupecreditagricole.jobs/fr/developpez-votre-carriere/votre-profil/stage/",
